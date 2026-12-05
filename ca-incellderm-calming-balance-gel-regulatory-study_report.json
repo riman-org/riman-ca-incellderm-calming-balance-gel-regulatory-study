@@ -857,5 +857,9 @@
       ],
       "conclusion": "Le Gel Calming Balance d'INCELLDERM démontre une solide acceptation fondamentale sur le marché canadien, particulièrement en termes de texture et de transparence réglementaire. Cependant, le score NPS négatif (-3,5) et la faible perception d'efficacité de certains ingrédients premium (Or 24K) indiquent un fossé entre les récits marketing et l'expérience consommateur. Le succès dans cette région nécessite un virage vers une communication basée sur les preuves, en tirant parti de la grande confiance accordée aux listes INCI complètes et aux Tests Tiers. En adaptant les messages aux microclimats spécifiques et en priorisant la validation technique exigée par les partenaires B2B et les consommateurs aisés, RIMAN peut convertir les utilisateurs passifs en promoteurs. Les itérations futures devraient envisager de reformuler ou de repositionner les actifs à faible concentration pour s'aligner sur le modèle de confiance 'INCI Descendant', garantissant que chaque bénéfice revendiqué soit visiblement soutenu par la hiérarchie des ingrédients et une vérification indépendante."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
